@@ -1,29 +1,22 @@
 # Hi, I'm Dan 👋
 
-Software engineer working at the intersection of **code and languages**. I write automated tests, build tooling around multilingual content, and care about software that works the same way in every language.
-
-42 School graduate (Architect in Digital Technologies, 2026).
-
-## What I do
-
-- **Test automation:** TDD, end-to-end tests (Playwright), CI pipelines, Docker-based environments.
-- **Localization & internationalization:** checking translation files (placeholders, tags, plurals), pseudo-localization, multilingual QA.
-- **Tooling & data pipelines:** Python and Rust services, scraping within the rules, LLM-assisted extraction with human review.
-- **Systems background:** C and C++ from the 42 curriculum (shell, HTTP server, threads, Unix signals).
-
-## Featured projects
-
-| Project | What it shows |
-|---|---|
-| [**malt-radar**](https://github.com/dansylvain/malt-radar) | Distributed edge/cloud pipeline: Python ingestion, local LLM extraction, daily Claude digest, Rust TUI. Tests and CI across services; legal-first data sourcing. |
-| [**ft_transcendence**](https://github.com/dansylvain/ft_transcendence) | Team capstone: multiplayer Pong with Django microservices, WebSockets, JWT auth, Docker Compose. I built the front end. |
-| [**42_webserv**](https://github.com/dansylvain/42_webserv) | HTTP/1.1 server in C++ (non-blocking I/O, CGI, config file) with unit and load tests. Built as a pair. |
-| [**42_minishell**](https://github.com/dansylvain/42_minishell) | A small Unix shell in C. |
+Linguist specializing in the quality of AI-generated language and in localization. I am currently training in MQM annotation. Website: [dansylvain.com](https://dansylvain.com)
 
 ## Languages
 
 **French** (native) · **German**, **Spanish** and **English** (C1)
 
+## Engineering foundations
+
+Software training at 42, a project-based programming school (Architect in Digital Technologies, 2026).
+
+| Project | What it is |
+|---|---|
+| [**so_long**](https://github.com/dansylvain/so_long_Wasm) | A 2D game in C, [playable in the browser](https://dansylvain.com/projects/so-long/) through WebAssembly. |
+| [**push_swap**](https://github.com/dansylvain/42_pushswap) | A two-stack sorting program in C, with a [live demo](https://dansylvain.com/projects/push-swap/). |
+| [**42_webserv**](https://github.com/dansylvain/42_webserv) | An HTTP server in C++, built as a pair. |
+| [**ft_transcendence**](https://github.com/dansylvain/ft_transcendence) | A multiplayer Pong web app, team project. I built the front end. |
+
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/dan-sylvain)
+[dansylvain.com/contact](https://dansylvain.com/contact/) · [LinkedIn](https://www.linkedin.com/in/dan-sylvain)
